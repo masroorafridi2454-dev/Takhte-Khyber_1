@@ -1,5 +1,5 @@
 import React,{useEffect,useMemo,useState}from'react';
-import{applyMove,describe,Game,key,legalMoves,newGame,Piece}from'./engine/game';
+import{applyMove,describe,Game,key,legalMoves,newGame,Piece}from'./game';
 const STORAGE='the-board-save-v2';
 export default function App(){
  const [game,setGame]=useState<Game>(()=>{try{const s=localStorage.getItem(STORAGE);return s?JSON.parse(s):newGame()}catch{return newGame()}});
